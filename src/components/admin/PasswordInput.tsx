@@ -83,6 +83,7 @@ export function PasswordInput({
           name={name}
           type={visible ? "text" : "password"}
           autoComplete={autoComplete}
+          suppressHydrationWarning={variant === "login"}
           required={required}
           minLength={minLength}
           maxLength={maxLength}

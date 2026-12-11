@@ -38,6 +38,7 @@ export function LoginForm({ error }: Props) {
           name="loginId"
           type="text"
           autoComplete="username"
+          suppressHydrationWarning
           required
           className="mt-1.5 w-full border border-zinc-200 bg-white px-3 py-2 text-sm outline-none focus:border-zinc-400"
         />

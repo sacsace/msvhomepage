@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { homeTypo } from "@/lib/home-typography";
 import {
@@ -73,6 +73,7 @@ type Props = {
   embedMonthOnLight?: boolean;
   /** 홈 잡지 스프레드용 — 주간 뷰를 paper 톤으로 */
   tone?: "ink" | "paper";
+  children?: ReactNode;
 };
 
 type MonthCell = { type: "blank" } | { type: "day"; day: number };
@@ -95,6 +96,7 @@ export function ComplianceCalendarWidget({
   variant = "week",
   embedMonthOnLight = false,
   tone = "ink",
+  children,
 }: Props) {
   const paper = tone === "paper";
   const ui = useMemo(() => complianceCalendarUi(locale), [locale]);
@@ -412,21 +414,24 @@ export function ComplianceCalendarWidget({
         </div>
       </div>
 
-      <button
-        type="button"
-        onClick={() => {
-          setMonthCursor(new Date(today.getFullYear(), today.getMonth(), 1));
-          setSelectedDetailYmd(null);
-          setMonthOpen(true);
-        }}
-        className={
-          paper
-            ? "relative z-20 mt-6 inline-flex min-h-[2.75rem] w-full items-center justify-center border border-msv-ink bg-transparent px-6 text-xs font-semibold uppercase tracking-[0.18em] text-msv-ink transition hover:bg-msv-ink hover:text-white sm:w-auto"
-            : "relative z-20 mt-5 w-full touch-manipulation rounded-xl border border-white/25 bg-white/10 py-2.5 text-sm font-semibold text-white transition hover:bg-white/15"
-        }
-      >
-        {ui.monthButton}
-      </button>
+      <div className={paper ? "mt-6 flex flex-wrap items-center gap-x-4 gap-y-3" : "mt-5"}>
+        <button
+          type="button"
+          onClick={() => {
+            setMonthCursor(new Date(today.getFullYear(), today.getMonth(), 1));
+            setSelectedDetailYmd(null);
+            setMonthOpen(true);
+          }}
+          className={
+            paper
+              ? "relative z-20 inline-flex min-h-[2.75rem] items-center justify-center border border-msv-ink bg-transparent px-6 text-xs font-semibold uppercase tracking-[0.18em] text-msv-ink transition hover:bg-msv-ink hover:text-white" + (children ? "" : " w-full sm:w-auto")
+              : "relative z-20 w-full touch-manipulation rounded-xl border border-white/25 bg-white/10 py-2.5 text-sm font-semibold text-white transition hover:bg-white/15"
+          }
+        >
+          {ui.monthButton}
+        </button>
+        {children}
+      </div>
 
       {monthOpen
         ? createPortal(

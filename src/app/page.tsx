@@ -44,7 +44,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export const revalidate = 15;
 
 /** 홈 공지·달력 2열에서 달력 카드 높이에 맞추기 위한 미리보기 개수(고정·최신 순) */
-const HOME_ANNOUNCEMENT_PREVIEW_COUNT = 6;
+const HOME_ANNOUNCEMENT_PREVIEW_COUNT = 5;
 
 export default async function HomePage() {
   const locale = await getRequestLocale();
