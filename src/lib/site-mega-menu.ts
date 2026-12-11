@@ -96,6 +96,14 @@ export function buildSiteMegaMenuColumns(locale: SiteLocale): MegaMenuColumn[] {
       href: withLocalePrefix("/software/wisc", locale),
       label: "WISC",
     },
+    {
+      href: withLocalePrefix("/software/frro", locale),
+      label: pickLocale(locale, {
+        ko: "FRRO 업무 트레킹 시스템",
+        en: "FRRO Workflow Tracking System",
+        zh: "FRRO 业务跟踪系统",
+      }),
+    },
   ];
 
   const resourceGroups = resourcesNavGroups(locale).map((g) => ({

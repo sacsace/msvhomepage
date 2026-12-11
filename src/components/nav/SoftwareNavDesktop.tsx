@@ -18,6 +18,7 @@ const subKo = [
   { href: "/software/payroll-mailer", label: "급여 명세서 이메일 발송 시스템" },
   { href: "/software/ics", label: "India Company Search (ICS)" },
   { href: "/software/wisc", label: "Website Information & Security Checker" },
+  { href: "/software/frro", label: "FRRO 업무 트레킹 시스템" },
 ] as const;
 
 const subEn = [
@@ -26,6 +27,7 @@ const subEn = [
   { href: "/software/payroll-mailer", label: "Payroll payslip email" },
   { href: "/software/ics", label: "India Company Search (ICS)" },
   { href: "/software/wisc", label: "Website Information & Security Checker" },
+  { href: "/software/frro", label: "FRRO Workflow Tracking System" },
 ] as const;
 
 const subZh = [
@@ -34,6 +36,7 @@ const subZh = [
   { href: "/software/payroll-mailer", label: "工资单邮件发送" },
   { href: "/software/ics", label: "India Company Search (ICS)" },
   { href: "/software/wisc", label: "Website Information & Security Checker" },
+  { href: "/software/frro", label: "FRRO 业务跟踪系统" },
 ] as const;
 
 function isExternalHref(href: string) {
