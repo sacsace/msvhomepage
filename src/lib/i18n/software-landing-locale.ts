@@ -44,7 +44,7 @@ export type SoftwareLandingCopy = {
 const webSitesKo: readonly SoftwareWebSite[] = [
   { href: "https://www.ickoa.org", label: "www.ickoa.org", note: "협회·기관 사이트" },
   { href: "https://www.winajes.com", label: "www.winajes.com", note: "기업·브랜드 사이트" },
-  { href: "https://www.hksc.in", label: "www.hksc.in", note: "인도 현지 기업 사이트" },
+  { href: "https://www.kumsungindia.com", label: "www.kumsungindia.com", note: "인도 현지 기업 사이트" },
   { href: "https://www.neocle.in", label: "www.neocle.in", note: "그룹사 · Neocle" },
   { href: "https://www.hotellotus.in", label: "www.hotellotus.in", note: "그룹사 · Hotel Lotus" },
 ];
@@ -52,7 +52,7 @@ const webSitesKo: readonly SoftwareWebSite[] = [
 const webSitesEn: readonly SoftwareWebSite[] = [
   { href: "https://www.ickoa.org", label: "www.ickoa.org", note: "Association / institution" },
   { href: "https://www.winajes.com", label: "www.winajes.com", note: "Corporate / brand" },
-  { href: "https://www.hksc.in", label: "www.hksc.in", note: "India local business" },
+  { href: "https://www.kumsungindia.com", label: "www.kumsungindia.com", note: "India local business" },
   { href: "https://www.neocle.in", label: "www.neocle.in", note: "Group · Neocle" },
   { href: "https://www.hotellotus.in", label: "www.hotellotus.in", note: "Group · Hotel Lotus" },
 ];
@@ -60,7 +60,7 @@ const webSitesEn: readonly SoftwareWebSite[] = [
 const webSitesZh: readonly SoftwareWebSite[] = [
   { href: "https://www.ickoa.org", label: "www.ickoa.org", note: "协会 / 机构站点" },
   { href: "https://www.winajes.com", label: "www.winajes.com", note: "企业 / 品牌站点" },
-  { href: "https://www.hksc.in", label: "www.hksc.in", note: "印度本地企业站点" },
+  { href: "https://www.kumsungindia.com", label: "www.kumsungindia.com", note: "印度本地企业站点" },
   { href: "https://www.neocle.in", label: "www.neocle.in", note: "集团 · Neocle" },
   { href: "https://www.hotellotus.in", label: "www.hotellotus.in", note: "集团 · Hotel Lotus" },
 ];
@@ -99,6 +99,11 @@ const ko: SoftwareLandingCopy = {
       href: "/software/wisc",
       title: "Website Information & Security Checker",
       desc: "웹사이트 도메인의 보안·인증·성능을 점검합니다. SSL·헤더·인증 응답 분석, 사이트 간 성능 비교와 분석 결과 내보내기(JSON)를 지원합니다.",
+    },
+    {
+      href: "/software/frro",
+      title: "FRRO 업무 트레킹 시스템",
+      desc: "인도 FRRO 업무의 진행 상태와 후속 조치를 추적합니다.",
     },
   ],
   openSite: "사이트 열기 ↗",
@@ -164,6 +169,11 @@ const en: SoftwareLandingCopy = {
       title: "Website Information & Security Checker",
       desc: "Checks domain security, certificates and performance — SSL, headers, auth response analysis and cross-site timing comparisons.",
     },
+    {
+      href: "/software/frro",
+      title: "FRRO Workflow Tracking System",
+      desc: "Track the status of FRRO cases and follow-up actions in India.",
+    },
   ],
   openSite: "Open site ↗",
   viewDetail: "Learn more →",
@@ -227,6 +237,11 @@ const zh: SoftwareLandingCopy = {
       href: "/software/wisc",
       title: "Website Information & Security Checker",
       desc: "检查域名安全、证书与性能 — SSL、响应头、认证分析与站点间耗时对比。",
+    },
+    {
+      href: "/software/frro",
+      title: "FRRO 业务跟踪系统",
+      desc: "跟踪印度 FRRO 业务的办理进度和后续事项。",
     },
   ],
   openSite: "打开网站 ↗",

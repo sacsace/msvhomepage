@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { getRequestBrowserPath } from "@/lib/get-request-browser-path";
 import { getRequestLocale } from "@/lib/get-request-locale";
-import { pickLocale, type SiteLocale } from "@/lib/site-locale";
+import { pickLocale, withLocalePrefix, type SiteLocale } from "@/lib/site-locale";
 import {
   pageHeroMeta,
   resolvePageHeroPattern,
@@ -214,7 +214,7 @@ export async function PageHeader({
             <div className="msv-ink-sweep mt-4 h-px w-14 bg-msv-mint" aria-hidden />
             <div className="mt-5 max-w-2xl">{content}</div>
           </div>
-          <div className="lg:col-span-5" aria-hidden>
+          <div className="lg:col-span-5">
             <ul className="list-none border border-msv-ink/10 p-0">
               {roster.map((name, i) => (
                 <li
@@ -258,6 +258,11 @@ export async function PageHeader({
 
   if (pattern === "folio") {
     const lineup = ["MVS", "HeresNow", "Payroll", "WISC"] as const;
+    const frroLabel = pickLocale(locale, {
+      ko: "FRRO 업무 트레킹 시스템",
+      en: "FRRO Workflow Tracking System",
+      zh: "FRRO 业务跟踪系统",
+    });
     return (
       <header className="relative isolate overflow-hidden border-b border-msv-ink/10 bg-[#f5f5f5]">
         <div
@@ -278,7 +283,7 @@ export async function PageHeader({
             <div className="msv-ink-sweep mt-4 h-px w-14 bg-msv-mint" aria-hidden />
             <div className="mt-5 max-w-2xl">{content}</div>
           </div>
-          <div className="lg:col-span-5" aria-hidden>
+          <div className="lg:col-span-5">
             <ul className="grid grid-cols-2 gap-px border border-msv-ink/10 bg-msv-ink/10 sm:grid-cols-2">
               {lineup.map((name, i) => (
                 <li
@@ -293,6 +298,19 @@ export async function PageHeader({
                   </span>
                 </li>
               ))}
+              <li className="col-span-2 bg-[#f5f5f5]">
+                <Link
+                  href={withLocalePrefix("/software/frro", locale)}
+                  className="flex min-h-[5.5rem] flex-col justify-between p-4 transition hover:bg-white focus-visible:outline focus-visible:-outline-offset-2 focus-visible:outline-msv-ink sm:min-h-[6.5rem] sm:p-5"
+                >
+                  <span aria-hidden className="font-sans text-[11px] font-semibold tabular-nums tracking-[0.14em] text-slate-400">
+                    {String(lineup.length + 1).padStart(2, "0")}
+                  </span>
+                  <span className="font-sans text-sm font-semibold tracking-[-0.02em] text-msv-ink sm:text-base">
+                    {frroLabel}
+                  </span>
+                </Link>
+              </li>
             </ul>
           </div>
         </div>
