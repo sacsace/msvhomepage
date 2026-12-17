@@ -7,7 +7,8 @@ import { getRequestLocale } from "@/lib/get-request-locale";
 import { softwareLandingCopy } from "@/lib/i18n/software-landing-locale";
 import { publicPageBodyShell } from "@/lib/public-page-styles";
 import { staticPageSeoLocalized } from "@/lib/seo-metadata";
-import { withLocalePrefix } from "@/lib/site-locale";
+import { pickLocale, withLocalePrefix } from "@/lib/site-locale";
+import { readPublicWebsiteProjects } from "@/lib/website-projects";
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getRequestLocale();
@@ -18,6 +19,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function SoftwarePage() {
   const locale = await getRequestLocale();
   const c = softwareLandingCopy(locale);
+  const websites = await readPublicWebsiteProjects();
   const L = (path: string) => withLocalePrefix(path, locale);
 
   return (
@@ -99,8 +101,8 @@ export default async function SoftwarePage() {
             <p className={`mt-6 max-w-2xl ${homeTypo.body}`}>{c.webLead}</p>
 
             <ul className="mt-10 list-none border-t border-msv-ink/15 p-0">
-              {c.webSites.map((site, i) => (
-                <li key={site.href} className="border-b border-msv-ink/10">
+              {websites.map((site, i) => (
+                <li key={site.id} className="border-b border-msv-ink/10">
                   <a
                     href={site.href}
                     target="_blank"
@@ -111,10 +113,10 @@ export default async function SoftwarePage() {
                       {String(i + 1).padStart(2, "0")}
                     </span>
                     <span className="min-w-0">
-                      <span className="block font-sans text-[1.05rem] font-semibold tracking-[-0.02em] text-msv-ink group-hover:underline group-hover:underline-offset-4">
+                      <span className="block font-sans text-[1.05rem] font-semibold tracking-[-0.02em] break-words text-msv-ink group-hover:underline group-hover:underline-offset-4">
                         {site.label}
                       </span>
-                      <span className="mt-1 block text-sm text-slate-500">{site.note}</span>
+                      <span className="mt-1 block text-sm text-slate-500">{pickLocale(locale, { ko: site.noteKo, en: site.noteEn, zh: site.noteZh })}</span>
                     </span>
                     <span className="shrink-0 text-xs font-semibold tracking-[0.08em] text-msv-ink/50">↗</span>
                   </a>

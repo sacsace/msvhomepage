@@ -70,11 +70,13 @@ function prismaSingletonMatchesCurrentSchema(client: unknown): boolean {
     leadershipStaticProfile?: { findMany?: unknown };
     sitePageView?: { count?: unknown };
     uploadedBlob?: { findMany?: unknown };
+    websiteProject?: { findMany?: unknown };
   };
   return (
     typeof c.leadershipStaticProfile?.findMany === "function" &&
     typeof c.sitePageView?.count === "function" &&
-    typeof c.uploadedBlob?.findMany === "function"
+    typeof c.uploadedBlob?.findMany === "function" &&
+    typeof c.websiteProject?.findMany === "function"
   );
 }
 

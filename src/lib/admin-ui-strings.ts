@@ -16,6 +16,7 @@ export function adminNavSections(locale: AdminUiLocale): readonly AdminNavSectio
         heading: "Content",
         links: [
           { href: "/admin/announcements", label: "Announcements" },
+          { href: "/admin/website-projects", label: "Website projects" },
           { href: "/admin/articles", label: "Resource library" },
           { href: "/admin/ongoing-tasks", label: "Projects" },
           { href: "/admin/tax-calendar", label: "Tax & compliance calendar" },
@@ -51,6 +52,7 @@ export function adminNavSections(locale: AdminUiLocale): readonly AdminNavSectio
       heading: "콘텐츠",
       links: [
         { href: "/admin/announcements", label: "공지사항" },
+        { href: "/admin/website-projects", label: "웹사이트 개발 사례" },
         { href: "/admin/articles", label: "자료실" },
         { href: "/admin/ongoing-tasks", label: "프로젝트 현황" },
         { href: "/admin/tax-calendar", label: "신고·준수 달력" },
@@ -120,6 +122,7 @@ export function adminDashboardData(locale: AdminUiLocale): AdminDashboardData {
           heading: "Content",
           cards: [
             { href: "/admin/announcements", title: "Announcements", desc: "Add · edit · delete" },
+            { href: "/admin/website-projects", title: "Website projects", desc: "Manage the public portfolio" },
             { href: "/admin/articles", title: "Resource library", desc: "Add · edit · delete" },
             { href: "/admin/ongoing-tasks", title: "Projects", desc: "Add · edit · delete" },
             {
@@ -193,6 +196,7 @@ export function adminDashboardData(locale: AdminUiLocale): AdminDashboardData {
         heading: "콘텐츠",
         cards: [
           { href: "/admin/announcements", title: "공지사항", desc: "등록 · 수정 · 삭제" },
+          { href: "/admin/website-projects", title: "웹사이트 개발 사례", desc: "공개 개발 사례 관리" },
           { href: "/admin/articles", title: "자료실", desc: "등록 · 수정 · 삭제" },
           { href: "/admin/ongoing-tasks", title: "프로젝트 현황", desc: "등록 · 수정 · 삭제" },
           {

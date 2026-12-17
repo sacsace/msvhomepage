@@ -54,6 +54,17 @@ model Article {
   updatedAt DateTime
 }
 
+model WebsiteProject {
+  id        String   @id @default(uuid())
+  href      String
+  label     String
+  noteKo    String
+  noteEn    String
+  noteZh    String
+  deleted   Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
 model Announcement {
   id        String   @id
   title     String

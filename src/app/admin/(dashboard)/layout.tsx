@@ -25,9 +25,9 @@ export default async function AdminDashboardLayout({
   const copy = adminLayoutCopy(uiLocale);
 
   return (
-    <div className="mx-auto flex min-h-screen max-w-6xl flex-col bg-slate-200 md:flex-row">
-      <aside className="border-b border-slate-800 bg-msv-navy px-4 py-6 text-slate-200 md:w-56 md:border-b-0 md:border-r md:px-4 md:py-8">
-        <p className="text-xs font-bold uppercase tracking-[0.12em] text-slate-400">Admin</p>
+    <div className="mx-auto flex min-h-screen max-w-[100rem] flex-col bg-[#f5f7fa] md:flex-row">
+      <aside className="border-b border-slate-800 bg-[#142132] px-5 py-6 text-slate-200 md:sticky md:top-0 md:h-dvh md:w-60 md:shrink-0 md:self-start md:overflow-y-auto md:border-b-0 md:py-7">
+        <p className="text-lg font-semibold tracking-tight text-white">MSV Admin</p>
         <div className="mt-4">
           <AdminSidebarNav sections={navSections} />
           <div className="mt-6 border-t border-white/15 pt-5">
@@ -46,7 +46,7 @@ export default async function AdminDashboardLayout({
           </div>
         </div>
       </aside>
-      <main className="flex-1 bg-slate-100 px-4 py-8 md:px-8 md:py-10">{children}</main>
+      <main className="min-w-0 flex-1 px-4 py-7 sm:px-7 lg:px-10 lg:py-9">{children}</main>
     </div>
   );
 }
