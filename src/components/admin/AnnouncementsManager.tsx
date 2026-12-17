@@ -150,6 +150,7 @@ export function AnnouncementsManager({ initialItems }: Props) {
     <form onSubmit={create} className="space-y-3 border-t border-zinc-100 px-4 py-4 sm:px-5 sm:py-5">
       <input
         required
+        suppressHydrationWarning
         value={createTitle}
         onChange={(e) => setCreateTitle(e.target.value)}
         placeholder="제목"
@@ -159,6 +160,7 @@ export function AnnouncementsManager({ initialItems }: Props) {
       <label className="flex items-center gap-2 text-sm text-zinc-700">
         <input
           type="checkbox"
+          suppressHydrationWarning
           checked={createPinned}
           onChange={(e) => setCreatePinned(e.target.checked)}
           className="rounded border-zinc-300"

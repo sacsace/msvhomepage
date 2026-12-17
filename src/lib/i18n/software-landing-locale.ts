@@ -45,6 +45,7 @@ const webSitesKo: readonly SoftwareWebSite[] = [
   { href: "https://www.ickoa.org", label: "www.ickoa.org", note: "협회·기관 사이트" },
   { href: "https://www.winajes.com", label: "www.winajes.com", note: "기업·브랜드 사이트" },
   { href: "https://www.kumsungindia.com", label: "www.kumsungindia.com", note: "인도 현지 기업 사이트" },
+  { href: "https://www.artfm.in/", label: "www.artfm.in", note: "인도 현지 기업 사이트" },
   { href: "https://www.neocle.in", label: "www.neocle.in", note: "그룹사 · Neocle" },
   { href: "https://www.hotellotus.in", label: "www.hotellotus.in", note: "그룹사 · Hotel Lotus" },
 ];
@@ -53,6 +54,7 @@ const webSitesEn: readonly SoftwareWebSite[] = [
   { href: "https://www.ickoa.org", label: "www.ickoa.org", note: "Association / institution" },
   { href: "https://www.winajes.com", label: "www.winajes.com", note: "Corporate / brand" },
   { href: "https://www.kumsungindia.com", label: "www.kumsungindia.com", note: "India local business" },
+  { href: "https://www.artfm.in/", label: "www.artfm.in", note: "India local business" },
   { href: "https://www.neocle.in", label: "www.neocle.in", note: "Group · Neocle" },
   { href: "https://www.hotellotus.in", label: "www.hotellotus.in", note: "Group · Hotel Lotus" },
 ];
@@ -61,6 +63,7 @@ const webSitesZh: readonly SoftwareWebSite[] = [
   { href: "https://www.ickoa.org", label: "www.ickoa.org", note: "协会 / 机构站点" },
   { href: "https://www.winajes.com", label: "www.winajes.com", note: "企业 / 品牌站点" },
   { href: "https://www.kumsungindia.com", label: "www.kumsungindia.com", note: "印度本地企业站点" },
+  { href: "https://www.artfm.in/", label: "www.artfm.in", note: "印度本地企业站点" },
   { href: "https://www.neocle.in", label: "www.neocle.in", note: "集团 · Neocle" },
   { href: "https://www.hotellotus.in", label: "www.hotellotus.in", note: "集团 · Hotel Lotus" },
 ];

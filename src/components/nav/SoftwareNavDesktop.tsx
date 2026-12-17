@@ -19,6 +19,7 @@ const subKo = [
   { href: "/software/ics", label: "India Company Search (ICS)" },
   { href: "/software/wisc", label: "Website Information & Security Checker" },
   { href: "/software/frro", label: "FRRO 업무 트레킹 시스템" },
+  { href: "/software#web", label: "웹사이트 개발" },
 ] as const;
 
 const subEn = [
@@ -28,6 +29,7 @@ const subEn = [
   { href: "/software/ics", label: "India Company Search (ICS)" },
   { href: "/software/wisc", label: "Website Information & Security Checker" },
   { href: "/software/frro", label: "FRRO Workflow Tracking System" },
+  { href: "/software#web", label: "Website development" },
 ] as const;
 
 const subZh = [
@@ -37,6 +39,7 @@ const subZh = [
   { href: "/software/ics", label: "India Company Search (ICS)" },
   { href: "/software/wisc", label: "Website Information & Security Checker" },
   { href: "/software/frro", label: "FRRO 业务跟踪系统" },
+  { href: "/software#web", label: "网站建设" },
 ] as const;
 
 function isExternalHref(href: string) {

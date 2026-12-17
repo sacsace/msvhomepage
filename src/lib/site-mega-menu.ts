@@ -104,6 +104,10 @@ export function buildSiteMegaMenuColumns(locale: SiteLocale): MegaMenuColumn[] {
         zh: "FRRO 业务跟踪系统",
       }),
     },
+    {
+      href: withLocalePrefix("/software#web", locale),
+      label: pickLocale(locale, { ko: "웹사이트 개발", en: "Website development", zh: "网站建设" }),
+    },
   ];
 
   const resourceGroups = resourcesNavGroups(locale).map((g) => ({
